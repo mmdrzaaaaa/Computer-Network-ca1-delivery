@@ -1,0 +1,32 @@
+# Binaries and compiled objects
+*.exe
+*.o
+*.obj
+ping-server
+ping-client
+chat-server
+chat-client
+ftp-server
+ftp-client
+
+# Archives
+*.zip
+*.tar.gz
+*.tar
+
+# Logs and runtime artifacts
+*.log
+*.tmp
+*.tmp.*
+debug.txt
+
+# IDE / Editor configurations
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db
+
